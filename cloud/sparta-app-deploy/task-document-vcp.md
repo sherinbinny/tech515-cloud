@@ -84,15 +84,6 @@ Two subnets were created:
 
 ### 4.1 Create Public Route Table
 
-![Image](images/vcp/11.png)
-<br><br><br>
-
-![Image](images/vcp/12.png)
-<br><br><br>
-
-![Image](images/vcp/13.png)
-<br><br><br>
-
 ![Image](images/vcp/14.png)
 <br><br><br>
 
